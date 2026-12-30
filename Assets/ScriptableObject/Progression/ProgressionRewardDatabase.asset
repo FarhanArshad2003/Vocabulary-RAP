@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72d4c2da22ea11343aa925fa64bc335e, type: 3}
+  m_Name: ProgressionRewardDatabase
+  m_EditorClassIdentifier: 
+  tiers:
+  - requiredProgressXp: 50
+    rewardCoins: 25
+    rewardLabel: 
+  - requiredProgressXp: 100
+    rewardCoins: 50
+    rewardLabel: 
+  - requiredProgressXp: 150
+    rewardCoins: 70
+    rewardLabel: 
+  - requiredProgressXp: 200
+    rewardCoins: 100
+    rewardLabel: 
+  - requiredProgressXp: 250
+    rewardCoins: 150
+    rewardLabel: 
+  - requiredProgressXp: 300
+    rewardCoins: 250
+    rewardLabel: 
+  - requiredProgressXp: 350
+    rewardCoins: 300
+    rewardLabel: 
+  - requiredProgressXp: 400
+    rewardCoins: 350
+    rewardLabel: 
+  - requiredProgressXp: 450
+    rewardCoins: 400
+    rewardLabel: 
+  - requiredProgressXp: 500
+    rewardCoins: 500
+    rewardLabel: 

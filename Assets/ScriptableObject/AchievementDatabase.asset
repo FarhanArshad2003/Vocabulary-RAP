@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e37b4f1c47f805249a32b7f325316711, type: 3}
+  m_Name: AchievementDatabase
+  m_EditorClassIdentifier: 
+  achievements:
+  - {fileID: 11400000, guid: 0db95fdcef60a044d97322dc8a6fe9f0, type: 2}
+  - {fileID: 11400000, guid: 5306b50da33f5da4d98535aa755cae11, type: 2}
+  - {fileID: 11400000, guid: 560f2a32240d6fb47b09e62076d9a1c0, type: 2}
+  - {fileID: 11400000, guid: e5bca891a26a94a40b31226857a50ca9, type: 2}
+  - {fileID: 11400000, guid: 1f187711bf2f1fe458cd90d792a3cd1b, type: 2}
+  - {fileID: 11400000, guid: ce191458fa4d59443b3dec16ee4763f5, type: 2}
+  - {fileID: 11400000, guid: 87d3e81f3d4cc0a4b9fad0f851ca0739, type: 2}
+  - {fileID: 11400000, guid: f845cca1c7afff54081c511793c8b1f3, type: 2}
+  - {fileID: 11400000, guid: 8eaa410ad39747b4182793368703cb8c, type: 2}
+  - {fileID: 11400000, guid: 2e0581c54cd4ca74ca53ec5bbae83246, type: 2}

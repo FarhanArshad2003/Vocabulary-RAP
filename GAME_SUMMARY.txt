@@ -1,0 +1,238 @@
+Vocabulary RAP (GSS) - Project Summary
+======================================
+
+1) High-level Overview
+-----------------------
+This project is a Unity game that combines:
+  - A Tetris-like gameplay loop (Tomino subsystem)
+  - A vocabulary learning/progression system (dictionary + Word Lab)
+  - A quiz system that runs both in Word Lab and interrupts gameplay after line clears
+
+User experience summary:
+  - Start at Main Menu
+  - Learn/unlock words in Word Lab using quizzes
+  - Play the Tetris-like game; clear lines to trigger vocabulary quizzes
+  - Quiz performance affects XP/accuracy and word progression (unlocked/mastered states)
+
+2) Scenes and Flow
+-------------------
+Scenes currently in build settings:
+  - MainMenu
+  - Gameplay
+
+Main Menu flow:
+  - Dictionary is initialized (DictionaryManager loads JSON)
+  - Main Menu shows player XP and quiz accuracy
+  - User can open Settings and enter Word Lab
+  - User can start the Gameplay scene
+
+Gameplay flow:
+  - Tomino game runs (piece movement, rotation, row clearing, level progression)
+  - When a full line is cleared, the game pauses immediately
+  - Line-clear particle effects play
+  - After particles finish, a gameplay quiz appears
+  - After answering, the game resumes
+
+3) Data Sources
+-----------------
+Vocabulary dictionary:
+  - Loaded from `Assets/data/New Data.json`
+  - Expected fields per entry:
+      - word (string)
+      - part_of_speech (string)
+      - definition (string)
+      - synonyms (array of strings)
+      - antonyms (array of strings)
+      - sentence (string)
+
+4) Persistence (Save/Load)
+-----------------------------
+The project uses `PlayerPrefs` for most persistence:
+  - Quiz accuracy stats:
+      - `correctAnswers`
+      - `totalQuestions`
+      - `accuracy` (cached percent for UI convenience)
+  - Global XP/score:
+      - Vocabulary XP saved via VocabularyScore:
+          - key: `Vocabulary_TotalXP`
+  - Word progression state (per word):
+      - `WordState_<wordText>`
+      - State enum:
+          - Locked
+          - InProgress (a.k.a. “discovered”)
+          - Unlocked
+          - Mastered
+  - Mastery points for practice:
+      - `MasteredPoints_<wordText>`
+
+Note:
+  - Keys for per-word progress are based on the raw `word` string, so if the dictionary text changes, progress keys may not match old data.
+
+5) Vocabulary Subsystem (Word Lab)
+-----------------------------------
+Core scripts:
+  - WordLab.cs
+  - WordDataHolder.cs
+  - DictionaryManager.cs
+  - QuizManager.cs
+  - QuizView.cs (UI)
+
+Word states and transitions:
+  - Locked -> InProgress
+      - User taps lock button for a word
+  - InProgress (Discover) -> Unlocked
+      - User runs a Discover quiz
+      - Requires multiple correct answers (configured as 2 correct answers)
+  - Unlocked (Mastery) -> Mastered
+      - User runs a Mastery quiz
+      - Requires more correct answers (configured as 4 correct answers)
+  - Mastered practice (unlimited)
+      - User can continue practicing the word
+      - Correct answers add mastery points (+1)
+      - Wrong answers remove mastery points (-1)
+      - If mastery points drop to 0, the word demotes to Unlocked
+
+Word Lab UI content:
+  - Word text
+  - Definition
+  - Example sentence
+  - Synonyms (comma-separated)
+  - Antonyms (comma-separated)
+  - Each word’s UI shows the correct state visuals/buttons
+
+Word Lab quiz behavior:
+  - Unlock/Discover and Mastery quizzes use progress mode:
+      - UI shows progress like “correct/required”
+      - Quiz advances until required correct answers are reached
+  - Mastered practice uses “practice” mode:
+      - Faster transitions
+      - Auto-advances
+      - Points are adjusted continuously
+
+6) Quiz System
+----------------
+QuizManager (quiz generation):
+  - Generates MCQ questions from dictionary data
+  - Question types include:
+      - Definition meaning
+      - Synonym question
+      - Antonym question
+      - Sentence context question
+  - Builds answer options:
+      - 1 correct + 3 incorrect (wrong answers are sampled from dictionary)
+  - Shuffles options
+
+QuizView (quiz UI):
+  - Shows quiz panel with:
+      - question text
+      - answer buttons
+      - correct/incorrect feedback visuals
+      - optionally XP label for Word Lab mode
+      - progress label for progress mode quizzes
+  - Has fold/unfold animations for a “paper” effect
+  - Supports:
+      - gameplay mode: panel closes after answer (auto-close)
+      - Word Lab mode: panel remains until user/back/continue actions
+      - practice mode: quick auto-advance behavior
+
+Accuracy tracking for quizzes:
+  - `QuizView` updates `correctAnswers` and `totalQuestions`
+  - `AccuracyTracker` broadcasts accuracy changes so UI can update instantly
+
+7) Gameplay Subsystem (Tomino)
+-------------------------------
+Core scripts:
+  - Tomino/GameController.cs
+  - Tomino/Game.cs
+  - Tomino/Model/Board.cs
+  - Tomino/View components configured in the Unity scene
+
+Gameplay loop:
+  - Piece spawn + movement + rotation + gravity/fall delay
+  - Collision detection and lock in place
+  - Row clearing:
+      - when a row is full, it is cleared
+      - score increases by a fixed value per cleared line
+  - Level progression:
+      - fall speed/delay changes based on cleared lines
+  - Game over when new pieces cannot be placed
+
+Pause and quiz interruption:
+  - On line clear, the game pauses immediately
+  - Line-clear particles play
+  - After particles complete, a vocabulary quiz appears
+
+8) Integration: Vocabulary into Gameplay
+------------------------------------------
+Core scripts:
+  - QuizGameplayController.cs (or older alternative VocabularyGameController.cs)
+
+QuizGameplayController responsibilities:
+  - Listen to Tomino’s `OnLinesClearedAfterParticles`
+  - Decide which word pool to use based on settings:
+      - if “Use Discover words” toggle is ON:
+          quiz can use Discovered + Unlocked/Mastered words
+      - if OFF:
+          quiz uses only Unlocked/Mastered words
+  - Generate a quiz question accordingly
+  - Show quiz panel in gameplay mode
+  - Handle answer:
+      - record XP/accuracy via VocabularyScore / PlayerPrefs counters
+      - award or deduct “word points” for Unlocked/Mastered words only
+      - wrong answers can reduce mastered points and demote a word
+  - Resume the Tomino game after quiz continue/auto-close
+  - If not enough unlocked words exist, show a “not enough words” panel
+
+9) Word Points / Mastery Feedback in Gameplay
+-----------------------------------------------
+Core scripts:
+  - WordPointsManager.cs
+
+Gameplay word scoring model:
+  - Correct gameplay quiz answers can add points to the word
+  - When enough correct answers are reached, word becomes Mastered
+  - Wrong answers can deduct mastery points:
+      - if points reach a threshold, demotion can occur
+
+10) Main Menu UI
+-----------------
+Main menu displays:
+  - Player XP score
+  - Accuracy percent
+  - Buttons to:
+      - start gameplay
+      - enter Word Lab
+      - open/close Settings
+
+Main menu accuracy refresh:
+  - Accuracy UI listens to AccuracyTracker so it updates instantly
+
+11) Settings and Audio
+------------------------
+AudioManager:
+  - Singleton that plays background music + SFX
+  - Buttons trigger click sounds, panel open/close sounds, etc.
+
+Settings:
+  - Stored in Tomino’s model settings (`Tomino/Script/Model/Settings.cs`)
+  - Includes gameplay/vocab-related options like “use discovered words”
+
+Pause panel:
+  - Displays pause UI and audio controls when the user pauses gameplay
+
+12) JSON Parsing Robustness (Developer Note)
+----------------------------------------------
+DictionaryManager attempts multiple parsing strategies to load the JSON.
+If Unity `JsonUtility` fails (commonly due to unsupported field types),
+the system falls back to a custom parser that extracts WordData manually.
+
+This prevents gameplay from breaking even if the first parsing method fails.
+
+13) Tests
+---------
+There are editor tests for Tomino core logic.
+Automated tests for vocabulary/quiz/UI/persistence behavior are limited or not prominent.
+
+End of Summary
+==============
+

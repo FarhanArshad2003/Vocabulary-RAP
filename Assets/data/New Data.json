@@ -1,0 +1,3152 @@
+[
+  {
+    "word": "Feign",
+    "part_of_speech": "verb",
+    "definition": "to pretend to have a feeling or condition",
+    "synonyms": [
+      "pretend",
+      "fake",
+      "simulate"
+    ],
+    "antonyms": [
+      "reveal",
+      "confess"
+    ],
+    "sentence": "He tried to feign interest, but his boredom was obvious."
+  },
+  {
+    "word": "Quell",
+    "part_of_speech": "verb",
+    "definition": "to calm or stop something, especially fear or unrest",
+    "synonyms": [
+      "calm",
+      "suppress",
+      "soothe"
+    ],
+    "antonyms": [
+      "provoke",
+      "incite"
+    ],
+    "sentence": "The teacher tried to quell the rumors before they spread."
+  },
+  {
+    "word": "Nuance",
+    "part_of_speech": "noun",
+    "definition": "a subtle difference in meaning, tone, or feeling",
+    "synonyms": [
+      "shade",
+      "subtlety",
+      "distinction"
+    ],
+    "antonyms": [
+      "obviousness",
+      "clarity"
+    ],
+    "sentence": "Good readers pay attention to the nuance in a character’s voice."
+  },
+  {
+    "word": "Wheedle",
+    "part_of_speech": "verb",
+    "definition": "to persuade someone using flattery or sweet talk",
+    "synonyms": [
+      "coax",
+      "charm",
+      "sweet-talk"
+    ],
+    "antonyms": [
+      "demand",
+      "bully"
+    ],
+    "sentence": "He tried to wheedle an extension out of his teacher."
+  },
+  {
+    "word": "Aloof",
+    "part_of_speech": "adjective",
+    "definition": "emotionally distant or not friendly",
+    "synonyms": [
+      "distant",
+      "detached",
+      "reserved"
+    ],
+    "antonyms": [
+      "friendly",
+      "welcoming"
+    ],
+    "sentence": "He seemed aloof at first, but he opened up once he felt comfortable."
+  },
+  {
+    "word": "Jovial",
+    "part_of_speech": "adjective",
+    "definition": "friendly and cheerful",
+    "synonyms": [
+      "cheery",
+      "good-natured",
+      "jolly"
+    ],
+    "antonyms": [
+      "sad",
+      "grumpy"
+    ],
+    "sentence": "The coach’s jovial attitude helped the team relax before the game."
+  },
+  {
+    "word": "Futile",
+    "part_of_speech": "adjective",
+    "definition": "having no useful result; pointless",
+    "synonyms": [
+      "pointless",
+      "useless",
+      "hopeless"
+    ],
+    "antonyms": [
+      "effective",
+      "productive"
+    ],
+    "sentence": "Arguing with someone who refuses to listen can feel futile."
+  },
+  {
+    "word": "Urbane",
+    "part_of_speech": "adjective",
+    "definition": "polished, confident, and sophisticated in manner",
+    "synonyms": [
+      "polished",
+      "suave",
+      "refined"
+    ],
+    "antonyms": [
+      "awkward",
+      "uncouth"
+    ],
+    "sentence": "The speaker’s urbane style impressed the audience."
+  },
+  {
+    "word": "Myriad",
+    "part_of_speech": "adjective",
+    "definition": "countless or extremely large in number",
+    "synonyms": [
+      "countless",
+      "numerous",
+      "many"
+    ],
+    "antonyms": [
+      "few",
+      "limited"
+    ],
+    "sentence": "There are myriad ways to learn vocabulary in the digital age."
+  },
+  {
+    "word": "Aspire",
+    "part_of_speech": "verb",
+    "definition": "to hope or aim to achieve something",
+    "synonyms": [
+      "strive",
+      "aim",
+      "hope"
+    ],
+    "antonyms": [
+      "dismiss",
+      "ignore"
+    ],
+    "sentence": "She aspires to start her own nonprofit after graduation."
+  },
+  {
+    "word": "Hubris",
+    "part_of_speech": "noun",
+    "definition": "excessive pride that often leads to downfall",
+    "synonyms": [
+      "arrogance",
+      "pride",
+      "conceit"
+    ],
+    "antonyms": [
+      "humility",
+      "modesty"
+    ],
+    "sentence": "His hubris made him ignore advice until it was too late."
+  },
+  {
+    "word": "Zenith",
+    "part_of_speech": "noun",
+    "definition": "the highest point or peak of something",
+    "synonyms": [
+      "peak",
+      "pinnacle",
+      "summit"
+    ],
+    "antonyms": [
+      "nadir",
+      "bottom"
+    ],
+    "sentence": "Winning the statewide competition felt like the zenith of her high school career."
+  },
+  {
+    "word": "Jaunty",
+    "part_of_speech": "adjective",
+    "definition": "having a lively, confident, and cheerful manner",
+    "synonyms": [
+      "cheerful",
+      "lively",
+      "sprightly"
+    ],
+    "antonyms": [
+      "gloomy",
+      "sad"
+    ],
+    "sentence": "He walked into the room with a jaunty step and a big grin."
+  },
+  {
+    "word": "Accord",
+    "part_of_speech": "noun",
+    "definition": "a formal agreement or harmony between people or groups",
+    "synonyms": [
+      "agreement",
+      "harmony",
+      "pact"
+    ],
+    "antonyms": [
+      "disagreement",
+      "conflict"
+    ],
+    "sentence": "After hours of negotiation, both sides finally reached an accord."
+  },
+  {
+    "word": "Umbrage",
+    "part_of_speech": "noun",
+    "definition": "offense or annoyance",
+    "synonyms": [
+      "offense",
+      "resentment",
+      "displeasure"
+    ],
+    "antonyms": [
+      "satisfaction",
+      "contentment"
+    ],
+    "sentence": "She took umbrage at the joke about her accent."
+  },
+  {
+    "word": "Dubious",
+    "part_of_speech": "adjective",
+    "definition": "doubtful or suspicious",
+    "synonyms": [
+      "questionable",
+      "uncertain",
+      "skeptical"
+    ],
+    "antonyms": [
+      "certain",
+      "trustworthy"
+    ],
+    "sentence": "She gave him a dubious look when he promised to be on time."
+  },
+  {
+    "word": "Peevish",
+    "part_of_speech": "adjective",
+    "definition": "easily annoyed or irritated",
+    "synonyms": [
+      "irritable",
+      "grumpy",
+      "testy"
+    ],
+    "antonyms": [
+      "pleasant",
+      "easygoing"
+    ],
+    "sentence": "Lack of sleep made him peevish all morning."
+  },
+  {
+    "word": "Acclaim",
+    "part_of_speech": "noun",
+    "definition": "public praise and approval",
+    "synonyms": [
+      "praise",
+      "applause",
+      "recognition"
+    ],
+    "antonyms": [
+      "criticism",
+      "disapproval"
+    ],
+    "sentence": "The young author’s first novel received widespread acclaim."
+  },
+  {
+    "word": "Immense",
+    "part_of_speech": "adjective",
+    "definition": "extremely large or great",
+    "synonyms": [
+      "huge",
+      "enormous",
+      "massive"
+    ],
+    "antonyms": [
+      "tiny",
+      "small"
+    ],
+    "sentence": "The stadium felt immense compared to their school gym."
+  },
+  {
+    "word": "Ghastly",
+    "part_of_speech": "adjective",
+    "definition": "shockingly horrible or frightening",
+    "synonyms": [
+      "horrible",
+      "terrifying",
+      "grisly"
+    ],
+    "antonyms": [
+      "pleasant",
+      "delightful"
+    ],
+    "sentence": "The horror movie had a few genuinely ghastly scenes."
+  },
+  {
+    "word": "Heedful",
+    "part_of_speech": "adjective",
+    "definition": "paying careful attention to something",
+    "synonyms": [
+      "attentive",
+      "mindful",
+      "alert"
+    ],
+    "antonyms": [
+      "careless",
+      "neglectful"
+    ],
+    "sentence": "She was heedful of the warning signs and left early."
+  },
+  {
+    "word": "Fervent",
+    "part_of_speech": "adjective",
+    "definition": "showing strong passion or enthusiasm",
+    "synonyms": [
+      "passionate",
+      "intense",
+      "ardent"
+    ],
+    "antonyms": [
+      "indifferent",
+      "apathetic"
+    ],
+    "sentence": "He is a fervent supporter of youth mental health programs."
+  },
+  {
+    "word": "Gainsay",
+    "part_of_speech": "verb",
+    "definition": "to deny or contradict something",
+    "synonyms": [
+      "deny",
+      "dispute",
+      "oppose"
+    ],
+    "antonyms": [
+      "admit",
+      "confirm"
+    ],
+    "sentence": "No one could gainsay her results after the scores came back."
+  },
+  {
+    "word": "Debacle",
+    "part_of_speech": "noun",
+    "definition": "a sudden and complete failure",
+    "synonyms": [
+      "disaster",
+      "collapse",
+      "mess"
+    ],
+    "antonyms": [
+      "success",
+      "triumph"
+    ],
+    "sentence": "The launch was a debacle, with glitches from start to finish."
+  },
+  {
+    "word": "Burgeon",
+    "part_of_speech": "verb",
+    "definition": "to grow or develop quickly",
+    "synonyms": [
+      "flourish",
+      "expand",
+      "blossom"
+    ],
+    "antonyms": [
+      "shrink",
+      "decline"
+    ],
+    "sentence": "Her small tutoring business began to burgeon after a few viral posts."
+  },
+  {
+    "word": "Profuse",
+    "part_of_speech": "adjective",
+    "definition": "given or produced in large amounts",
+    "synonyms": [
+      "abundant",
+      "lavish",
+      "plentiful"
+    ],
+    "antonyms": [
+      "scarce",
+      "limited"
+    ],
+    "sentence": "She offered profuse thanks to everyone who helped."
+  },
+  {
+    "word": "Nocuous",
+    "part_of_speech": "adjective",
+    "definition": "harmful or likely to cause damage",
+    "synonyms": [
+      "harmful",
+      "toxic",
+      "dangerous"
+    ],
+    "antonyms": [
+      "harmless",
+      "safe"
+    ],
+    "sentence": "Breathing in the nocuous fumes could make people sick."
+  },
+  {
+    "word": "Copious",
+    "part_of_speech": "adjective",
+    "definition": "large in amount; more than enough",
+    "synonyms": [
+      "abundant",
+      "plentiful",
+      "ample"
+    ],
+    "antonyms": [
+      "scarce",
+      "limited"
+    ],
+    "sentence": "She took copious notes during the lecture to review later."
+  },
+  {
+    "word": "Nascent",
+    "part_of_speech": "adjective",
+    "definition": "just beginning to develop or exist",
+    "synonyms": [
+      "emerging",
+      "developing",
+      "growing"
+    ],
+    "antonyms": [
+      "established",
+      "mature"
+    ],
+    "sentence": "Her nascent interest in coding grew into a serious passion."
+  },
+  {
+    "word": "Profane",
+    "part_of_speech": "adjective",
+    "definition": "disrespectful toward something sacred or serious",
+    "synonyms": [
+      "irreverent",
+      "vulgar",
+      "blasphemous"
+    ],
+    "antonyms": [
+      "reverent",
+      "respectful"
+    ],
+    "sentence": "The comedian’s profane jokes offended some people in the crowd."
+  },
+  {
+    "word": "Winsome",
+    "part_of_speech": "adjective",
+    "definition": "attractive in a sweet and charming way",
+    "synonyms": [
+      "charming",
+      "sweet",
+      "appealing"
+    ],
+    "antonyms": [
+      "off-putting",
+      "unpleasant"
+    ],
+    "sentence": "Her winsome smile made new students feel at ease."
+  },
+  {
+    "word": "Satiate",
+    "part_of_speech": "verb",
+    "definition": "to satisfy a desire or appetite completely",
+    "synonyms": [
+      "satisfy",
+      "fill",
+      "quench"
+    ],
+    "antonyms": [
+      "starve",
+      "deprive"
+    ],
+    "sentence": "The huge meal was enough to satiate everyone at the table."
+  },
+  {
+    "word": "Impasse",
+    "part_of_speech": "noun",
+    "definition": "a situation where no progress can be made",
+    "synonyms": [
+      "stalemate",
+      "deadlock",
+      "standstill"
+    ],
+    "antonyms": [
+      "breakthrough",
+      "solution"
+    ],
+    "sentence": "The negotiations reached an impasse when neither side would compromise."
+  },
+  {
+    "word": "Callous",
+    "part_of_speech": "adjective",
+    "definition": "showing no concern for others' feelings or suffering",
+    "synonyms": [
+      "insensitive",
+      "heartless",
+      "cold"
+    ],
+    "antonyms": [
+      "compassionate",
+      "kind"
+    ],
+    "sentence": "His callous remark about her situation hurt more than he realized."
+  },
+  {
+    "word": "Zealous",
+    "part_of_speech": "adjective",
+    "definition": "showing great energy or enthusiasm for a cause or idea",
+    "synonyms": [
+      "enthusiastic",
+      "passionate",
+      "eager"
+    ],
+    "antonyms": [
+      "indifferent",
+      "uninterested"
+    ],
+    "sentence": "He became zealous about promoting financial literacy at school."
+  },
+  {
+    "word": "Appease",
+    "part_of_speech": "verb",
+    "definition": "to calm someone by giving them what they want or need",
+    "synonyms": [
+      "soothe",
+      "placate",
+      "pacify"
+    ],
+    "antonyms": [
+      "provoke",
+      "agitate"
+    ],
+    "sentence": "They offered a refund to appease the angry customer."
+  },
+  {
+    "word": "Laudable",
+    "part_of_speech": "adjective",
+    "definition": "deserving praise and admiration",
+    "synonyms": [
+      "praiseworthy",
+      "commendable",
+      "admirable"
+    ],
+    "antonyms": [
+      "shameful",
+      "blameworthy"
+    ],
+    "sentence": "Her commitment to mentoring younger students is truly laudable."
+  },
+  {
+    "word": "Gullible",
+    "part_of_speech": "adjective",
+    "definition": "easily tricked or convinced",
+    "synonyms": [
+      "naive",
+      "trusting",
+      "credulous"
+    ],
+    "antonyms": [
+      "skeptical",
+      "cautious"
+    ],
+    "sentence": "He was too gullible and believed every rumor he read online."
+  },
+  {
+    "word": "Succinct",
+    "part_of_speech": "adjective",
+    "definition": "expressed clearly in a few words",
+    "synonyms": [
+      "concise",
+      "brief",
+      "to the point"
+    ],
+    "antonyms": [
+      "wordy",
+      "long-winded"
+    ],
+    "sentence": "Her succinct summary captured the main idea perfectly."
+  },
+  {
+    "word": "Quagmire",
+    "part_of_speech": "noun",
+    "definition": "a difficult, messy, or complicated situation",
+    "synonyms": [
+      "mess",
+      "predicament",
+      "dilemma"
+    ],
+    "antonyms": [
+      "solution",
+      "escape"
+    ],
+    "sentence": "The conflicting rules created a quagmire for the event planners."
+  },
+  {
+    "word": "Tangible",
+    "part_of_speech": "adjective",
+    "definition": "able to be touched or clearly measured",
+    "synonyms": [
+      "touchable",
+      "concrete",
+      "real"
+    ],
+    "antonyms": [
+      "intangible",
+      "abstract"
+    ],
+    "sentence": "The tutoring program produced tangible improvements in test scores."
+  },
+  {
+    "word": "Flippant",
+    "part_of_speech": "adjective",
+    "definition": "not showing a serious or respectful attitude",
+    "synonyms": [
+      "disrespectful",
+      "careless",
+      "glib"
+    ],
+    "antonyms": [
+      "respectful",
+      "serious"
+    ],
+    "sentence": "Her flippant response to the serious question annoyed the teacher."
+  },
+  {
+    "word": "Renounce",
+    "part_of_speech": "verb",
+    "definition": "to give up or reject something publicly",
+    "synonyms": [
+      "reject",
+      "disown",
+      "abandon"
+    ],
+    "antonyms": [
+      "claim",
+      "accept"
+    ],
+    "sentence": "He chose to renounce his role in the toxic group chat."
+  },
+  {
+    "word": "Palpable",
+    "part_of_speech": "adjective",
+    "definition": "so strong that it seems like it can be touched or felt",
+    "synonyms": [
+      "tangible",
+      "noticeable",
+      "obvious"
+    ],
+    "antonyms": [
+      "subtle",
+      "invisible"
+    ],
+    "sentence": "The tension in the room was almost palpable before the test."
+  },
+  {
+    "word": "Bumptious",
+    "part_of_speech": "adjective",
+    "definition": "annoyingly self-assertive or pushy",
+    "synonyms": [
+      "arrogant",
+      "overbearing",
+      "cocky"
+    ],
+    "antonyms": [
+      "modest",
+      "meek"
+    ],
+    "sentence": "His bumptious attitude made group projects difficult."
+  },
+  {
+    "word": "Malleable",
+    "part_of_speech": "adjective",
+    "definition": "easily shaped or influenced",
+    "synonyms": [
+      "flexible",
+      "adaptable",
+      "pliable"
+    ],
+    "antonyms": [
+      "rigid",
+      "stubborn"
+    ],
+    "sentence": "Teens can be malleable, so positive influences really matter."
+  },
+  {
+    "word": "Hackneyed",
+    "part_of_speech": "adjective",
+    "definition": "overused and lacking originality",
+    "synonyms": [
+      "cliché",
+      "trite",
+      "stale"
+    ],
+    "antonyms": [
+      "fresh",
+      "original"
+    ],
+    "sentence": "The speech was full of hackneyed phrases about chasing dreams."
+  },
+  {
+    "word": "Plausible",
+    "part_of_speech": "adjective",
+    "definition": "seeming reasonable or believable",
+    "synonyms": [
+      "believable",
+      "likely",
+      "credible"
+    ],
+    "antonyms": [
+      "unlikely",
+      "far-fetched"
+    ],
+    "sentence": "Her excuse sounded plausible, so the teacher gave her another chance."
+  },
+  {
+    "word": "Dauntless",
+    "part_of_speech": "adjective",
+    "definition": "showing fearlessness and determination",
+    "synonyms": [
+      "brave",
+      "courageous",
+      "bold"
+    ],
+    "antonyms": [
+      "fearful",
+      "timid"
+    ],
+    "sentence": "Her dauntless attitude inspired the rest of the team to keep going."
+  },
+  {
+    "word": "Acumen",
+    "part_of_speech": "noun",
+    "definition": "the ability to make quick, smart judgments",
+    "synonyms": [
+      "shrewdness",
+      "insight",
+      "sharpness"
+    ],
+    "antonyms": [
+      "ineptitude",
+      "ignorance"
+    ],
+    "sentence": "Her business acumen helped the startup grow in record time."
+  },
+  {
+    "word": "Enigma",
+    "part_of_speech": "noun",
+    "definition": "a person or thing that is mysterious or difficult to understand",
+    "synonyms": [
+      "mystery",
+      "puzzle",
+      "riddle"
+    ],
+    "antonyms": [
+      "clarity",
+      "certainty"
+    ],
+    "sentence": "Even close friends considered his sudden decision an enigma."
+  },
+  {
+    "word": "Vilify",
+    "part_of_speech": "verb",
+    "definition": "to speak about someone in a very negative and unfair way",
+    "synonyms": [
+      "slander",
+      "defame",
+      "attack"
+    ],
+    "antonyms": [
+      "praise",
+      "commend"
+    ],
+    "sentence": "It is easy to vilify people online without knowing the whole story."
+  },
+  {
+    "word": "Opulent",
+    "part_of_speech": "adjective",
+    "definition": "richly decorated and luxurious",
+    "synonyms": [
+      "luxurious",
+      "lavish",
+      "extravagant"
+    ],
+    "antonyms": [
+      "simple",
+      "modest"
+    ],
+    "sentence": "The hotel lobby was opulent, with marble floors and chandeliers."
+  },
+  {
+    "word": "Erratic",
+    "part_of_speech": "adjective",
+    "definition": "not consistent or regular; unpredictable",
+    "synonyms": [
+      "inconsistent",
+      "unpredictable",
+      "irregular"
+    ],
+    "antonyms": [
+      "steady",
+      "consistent"
+    ],
+    "sentence": "His erratic sleep schedule made mornings a struggle."
+  },
+  {
+    "word": "Kinetic",
+    "part_of_speech": "adjective",
+    "definition": "related to motion or movement",
+    "synonyms": [
+      "moving",
+      "active",
+      "dynamic"
+    ],
+    "antonyms": [
+      "still",
+      "static"
+    ],
+    "sentence": "The dance performance was full of kinetic energy and sharp moves."
+  },
+  {
+    "word": "Nullify",
+    "part_of_speech": "verb",
+    "definition": "to make something invalid or ineffective",
+    "synonyms": [
+      "cancel",
+      "void",
+      "invalidate"
+    ],
+    "antonyms": [
+      "confirm",
+      "validate"
+    ],
+    "sentence": "Breaking the contract could nullify the entire agreement."
+  },
+  {
+    "word": "Jocular",
+    "part_of_speech": "adjective",
+    "definition": "fond of joking; playful or humorous",
+    "synonyms": [
+      "funny",
+      "playful",
+      "joking"
+    ],
+    "antonyms": [
+      "serious",
+      "solemn"
+    ],
+    "sentence": "His jocular comments kept the mood light during the meeting."
+  },
+  {
+    "word": "Onerous",
+    "part_of_speech": "adjective",
+    "definition": "involving a lot of effort and difficulty",
+    "synonyms": [
+      "burdensome",
+      "difficult",
+      "heavy"
+    ],
+    "antonyms": [
+      "easy",
+      "light"
+    ],
+    "sentence": "Balancing school, work, and family can be an onerous task."
+  },
+  {
+    "word": "Utopian",
+    "part_of_speech": "adjective",
+    "definition": "idealistic and aiming for a perfect society",
+    "synonyms": [
+      "idealistic",
+      "perfect",
+      "visionary"
+    ],
+    "antonyms": [
+      "realistic",
+      "dystopian"
+    ],
+    "sentence": "Their plan for a conflict-free school sounded utopian but inspiring."
+  },
+  {
+    "word": "Modicum",
+    "part_of_speech": "noun",
+    "definition": "a small but valuable amount of something",
+    "synonyms": [
+      "small amount",
+      "bit",
+      "trace"
+    ],
+    "antonyms": [
+      "abundance",
+      "excess"
+    ],
+    "sentence": "He showed not even a modicum of regret for his actions."
+  },
+  {
+    "word": "Eminent",
+    "part_of_speech": "adjective",
+    "definition": "famous and respected within a particular field",
+    "synonyms": [
+      "distinguished",
+      "renowned",
+      "notable"
+    ],
+    "antonyms": [
+      "unknown",
+      "obscure"
+    ],
+    "sentence": "An eminent scientist visited the school to talk about climate change."
+  },
+  {
+    "word": "Epitome",
+    "part_of_speech": "noun",
+    "definition": "a perfect example of a quality or type",
+    "synonyms": [
+      "embodiment",
+      "ideal",
+      "model"
+    ],
+    "antonyms": [
+      "opposite",
+      "antithesis"
+    ],
+    "sentence": "She is the epitome of patience when helping new students."
+  },
+  {
+    "word": "Cursory",
+    "part_of_speech": "adjective",
+    "definition": "done quickly and without much attention to detail",
+    "synonyms": [
+      "brief",
+      "hasty",
+      "superficial"
+    ],
+    "antonyms": [
+      "thorough",
+      "careful"
+    ],
+    "sentence": "He gave the contract only a cursory glance before signing it."
+  },
+  {
+    "word": "Avarice",
+    "part_of_speech": "noun",
+    "definition": "an extreme desire for wealth or material gain",
+    "synonyms": [
+      "greed",
+      "covetousness",
+      "materialism"
+    ],
+    "antonyms": [
+      "generosity",
+      "charity"
+    ],
+    "sentence": "His decisions were driven more by avarice than by any real need."
+  },
+  {
+    "word": "Uncanny",
+    "part_of_speech": "adjective",
+    "definition": "strange in a way that is hard to explain",
+    "synonyms": [
+      "eerie",
+      "weird",
+      "remarkable"
+    ],
+    "antonyms": [
+      "ordinary",
+      "normal"
+    ],
+    "sentence": "He has an uncanny ability to remember random facts."
+  },
+  {
+    "word": "Brevity",
+    "part_of_speech": "noun",
+    "definition": "the quality of being brief and to the point",
+    "synonyms": [
+      "conciseness",
+      "shortness",
+      "compactness"
+    ],
+    "antonyms": [
+      "lengthiness",
+      "wordiness"
+    ],
+    "sentence": "The teacher appreciated the brevity of her clear, one-page summary."
+  },
+  {
+    "word": "Emulate",
+    "part_of_speech": "verb",
+    "definition": "to imitate someone in order to match or surpass them",
+    "synonyms": [
+      "imitate",
+      "copy",
+      "mirror"
+    ],
+    "antonyms": [
+      "neglect",
+      "ignore"
+    ],
+    "sentence": "He tried to emulate his mentor’s work ethic and focus."
+  },
+  {
+    "word": "Ravenous",
+    "part_of_speech": "adjective",
+    "definition": "extremely hungry",
+    "synonyms": [
+      "starving",
+      "famished",
+      "hungry"
+    ],
+    "antonyms": [
+      "full",
+      "satisfied"
+    ],
+    "sentence": "After practice, the whole team was ravenous."
+  },
+  {
+    "word": "Desolate",
+    "part_of_speech": "adjective",
+    "definition": "empty, bleak, and lifeless",
+    "synonyms": [
+      "barren",
+      "lonely",
+      "isolated"
+    ],
+    "antonyms": [
+      "lively",
+      "crowded"
+    ],
+    "sentence": "The playground looked desolate after the school closed."
+  },
+  {
+    "word": "Indolent",
+    "part_of_speech": "adjective",
+    "definition": "lazy and avoiding effort",
+    "synonyms": [
+      "lazy",
+      "sluggish",
+      "inactive"
+    ],
+    "antonyms": [
+      "energetic",
+      "hardworking"
+    ],
+    "sentence": "An indolent attitude made it hard for him to finish assignments."
+  },
+  {
+    "word": "Imminent",
+    "part_of_speech": "adjective",
+    "definition": "about to happen very soon",
+    "synonyms": [
+      "near",
+      "approaching",
+      "upcoming"
+    ],
+    "antonyms": [
+      "distant",
+      "remote"
+    ],
+    "sentence": "Dark clouds signaled that a storm was imminent."
+  },
+  {
+    "word": "Gravitas",
+    "part_of_speech": "noun",
+    "definition": "seriousness and dignity in manner",
+    "synonyms": [
+      "seriousness",
+      "weight",
+      "dignity"
+    ],
+    "antonyms": [
+      "frivolity",
+      "lightness"
+    ],
+    "sentence": "The principal spoke with gravitas during the graduation ceremony."
+  },
+  {
+    "word": "Vehement",
+    "part_of_speech": "adjective",
+    "definition": "showing strong and intense emotion",
+    "synonyms": [
+      "passionate",
+      "forceful",
+      "fierce"
+    ],
+    "antonyms": [
+      "mild",
+      "weak"
+    ],
+    "sentence": "She was vehement in defending her friend from unfair criticism."
+  },
+  {
+    "word": "Vigilant",
+    "part_of_speech": "adjective",
+    "definition": "carefully watching for danger or problems",
+    "synonyms": [
+      "watchful",
+      "alert",
+      "attentive"
+    ],
+    "antonyms": [
+      "careless",
+      "distracted"
+    ],
+    "sentence": "Security remained vigilant during the crowded event."
+  },
+  {
+    "word": "Emphatic",
+    "part_of_speech": "adjective",
+    "definition": "expressed with strong emphasis or force",
+    "synonyms": [
+      "forceful",
+      "insistent",
+      "firm"
+    ],
+    "antonyms": [
+      "weak",
+      "uncertain"
+    ],
+    "sentence": "She was emphatic that she would not miss another deadline."
+  },
+  {
+    "word": "Undulate",
+    "part_of_speech": "verb",
+    "definition": "to move in smooth, wave-like motion",
+    "synonyms": [
+      "wave",
+      "ripple",
+      "flow"
+    ],
+    "antonyms": [
+      "stay still",
+      "flatten"
+    ],
+    "sentence": "The crowd seemed to undulate as people danced to the music."
+  },
+  {
+    "word": "Venerate",
+    "part_of_speech": "verb",
+    "definition": "to greatly respect or honor someone",
+    "synonyms": [
+      "revere",
+      "honor",
+      "respect"
+    ],
+    "antonyms": [
+      "disrespect",
+      "dishonor"
+    ],
+    "sentence": "Many students venerate the teacher who helped them believe in themselves."
+  },
+  {
+    "word": "Petulant",
+    "part_of_speech": "adjective",
+    "definition": "acting in a childish, bad-tempered way",
+    "synonyms": [
+      "moody",
+      "irritable",
+      "sulky"
+    ],
+    "antonyms": [
+      "patient",
+      "good-natured"
+    ],
+    "sentence": "She grew petulant when things did not go exactly her way."
+  },
+  {
+    "word": "Luminous",
+    "part_of_speech": "adjective",
+    "definition": "giving off light or glowing brightly",
+    "synonyms": [
+      "glowing",
+      "radiant",
+      "bright"
+    ],
+    "antonyms": [
+      "dim",
+      "dull"
+    ],
+    "sentence": "The phone screen was the only luminous object in the dark room."
+  },
+  {
+    "word": "Decimate",
+    "part_of_speech": "verb",
+    "definition": "to destroy a large part of something",
+    "synonyms": [
+      "devastate",
+      "ruin",
+      "wipe out"
+    ],
+    "antonyms": [
+      "preserve",
+      "protect"
+    ],
+    "sentence": "The storm threatened to decimate the small coastal town."
+  },
+  {
+    "word": "Catalyst",
+    "part_of_speech": "noun",
+    "definition": "something that sparks or speeds up change",
+    "synonyms": [
+      "spark",
+      "trigger",
+      "stimulus"
+    ],
+    "antonyms": [
+      "hindrance",
+      "block"
+    ],
+    "sentence": "The viral post became the catalyst for his new career."
+  },
+  {
+    "word": "Reticent",
+    "part_of_speech": "adjective",
+    "definition": "reluctant to speak or share one’s thoughts",
+    "synonyms": [
+      "reserved",
+      "quiet",
+      "tight-lipped"
+    ],
+    "antonyms": [
+      "talkative",
+      "open"
+    ],
+    "sentence": "He was reticent about discussing his personal life in class."
+  },
+  {
+    "word": "Redacted",
+    "part_of_speech": "adjective",
+    "definition": "edited to remove or hide sensitive information",
+    "synonyms": [
+      "censored",
+      "edited",
+      "blacked out"
+    ],
+    "antonyms": [
+      "revealed",
+      "uncensored"
+    ],
+    "sentence": "Most of the names in the report were redacted for privacy."
+  },
+  {
+    "word": "Visceral",
+    "part_of_speech": "adjective",
+    "definition": "felt deeply and instinctively, rather than through thought",
+    "synonyms": [
+      "deep",
+      "instinctive",
+      "emotional"
+    ],
+    "antonyms": [
+      "rational",
+      "detached"
+    ],
+    "sentence": "The documentary stirred a visceral reaction in the audience."
+  },
+  {
+    "word": "Oblivion",
+    "part_of_speech": "noun",
+    "definition": "the state of being completely forgotten or unaware",
+    "synonyms": [
+      "forgetfulness",
+      "unawareness",
+      "nothingness"
+    ],
+    "antonyms": [
+      "consciousness",
+      "fame"
+    ],
+    "sentence": "The once-popular app faded into oblivion within a year."
+  },
+  {
+    "word": "Polarize",
+    "part_of_speech": "verb",
+    "definition": "to split people into opposing groups or opinions",
+    "synonyms": [
+      "divide",
+      "split",
+      "separate"
+    ],
+    "antonyms": [
+      "unite",
+      "reconcile"
+    ],
+    "sentence": "The issue began to polarize students into two strong camps."
+  },
+  {
+    "word": "Plethora",
+    "part_of_speech": "noun",
+    "definition": "a very large or excessive amount of something",
+    "synonyms": [
+      "excess",
+      "abundance",
+      "overflow"
+    ],
+    "antonyms": [
+      "shortage",
+      "scarcity"
+    ],
+    "sentence": "The internet offers a plethora of resources for test prep."
+  },
+  {
+    "word": "Quandary",
+    "part_of_speech": "noun",
+    "definition": "a state of confusion about what to do",
+    "synonyms": [
+      "dilemma",
+      "puzzle",
+      "predicament"
+    ],
+    "antonyms": [
+      "certainty",
+      "solution"
+    ],
+    "sentence": "She was in a quandary about which college to attend."
+  },
+  {
+    "word": "Amicable",
+    "part_of_speech": "adjective",
+    "definition": "friendly and peaceful, especially in a difficult situation",
+    "synonyms": [
+      "friendly",
+      "cordial",
+      "polite"
+    ],
+    "antonyms": [
+      "hostile",
+      "bitter"
+    ],
+    "sentence": "They had an amicable breakup and stayed in touch as friends."
+  },
+  {
+    "word": "Prolific",
+    "part_of_speech": "adjective",
+    "definition": "producing a large amount of work or results",
+    "synonyms": [
+      "productive",
+      "creative",
+      "fertile"
+    ],
+    "antonyms": [
+      "unproductive",
+      "inactive"
+    ],
+    "sentence": "He is a prolific songwriter who releases new music every month."
+  },
+  {
+    "word": "Hedonist",
+    "part_of_speech": "noun",
+    "definition": "a person who is devoted to seeking pleasure",
+    "synonyms": [
+      "pleasure-seeker",
+      "sensualist",
+      "thrill-seeker"
+    ],
+    "antonyms": [
+      "ascetic",
+      "puritan"
+    ],
+    "sentence": "He lived like a hedonist, always chasing the next fun experience."
+  },
+  {
+    "word": "Inherent",
+    "part_of_speech": "adjective",
+    "definition": "existing as a natural or essential part of something",
+    "synonyms": [
+      "built-in",
+      "innate",
+      "natural"
+    ],
+    "antonyms": [
+      "acquired",
+      "external"
+    ],
+    "sentence": "Risk is an inherent part of starting a business."
+  },
+  {
+    "word": "Volatile",
+    "part_of_speech": "adjective",
+    "definition": "likely to change suddenly, especially in a bad way",
+    "synonyms": [
+      "unstable",
+      "explosive",
+      "changeable"
+    ],
+    "antonyms": [
+      "stable",
+      "steady"
+    ],
+    "sentence": "The situation at home was volatile, so he preferred staying late at school."
+  },
+  {
+    "word": "Mnemonic",
+    "part_of_speech": "noun",
+    "definition": "a memory trick or device to help you remember something",
+    "synonyms": [
+      "memory aid",
+      "trick",
+      "cue"
+    ],
+    "antonyms": [
+      "forgetfulness",
+      "confusion"
+    ],
+    "sentence": "She used a catchy mnemonic to remember the order of operations."
+  },
+  {
+    "word": "Impetuous",
+    "part_of_speech": "adjective",
+    "definition": "acting quickly without thinking",
+    "synonyms": [
+      "rash",
+      "hasty",
+      "impulsive"
+    ],
+    "antonyms": [
+      "cautious",
+      "careful"
+    ],
+    "sentence": "Her impetuous decision to quit shocked everyone."
+  },
+  {
+    "word": "Nefarious",
+    "part_of_speech": "adjective",
+    "definition": "extremely wicked or criminal",
+    "synonyms": [
+      "evil",
+      "villainous",
+      "immoral"
+    ],
+    "antonyms": [
+      "honorable",
+      "good"
+    ],
+    "sentence": "The movie’s villain had a truly nefarious plan."
+  },
+  {
+    "word": "Vexatious",
+    "part_of_speech": "adjective",
+    "definition": "causing irritation or annoyance",
+    "synonyms": [
+      "annoying",
+      "irritating",
+      "bothersome"
+    ],
+    "antonyms": [
+      "pleasant",
+      "soothing"
+    ],
+    "sentence": "The constant pop-up ads were vexatious and distracting."
+  },
+  {
+    "word": "Innocuous",
+    "part_of_speech": "adjective",
+    "definition": "not harmful or offensive",
+    "synonyms": [
+      "harmless",
+      "safe",
+      "inoffensive"
+    ],
+    "antonyms": [
+      "harmful",
+      "offensive"
+    ],
+    "sentence": "The comment seemed innocuous but still hurt his feelings."
+  },
+  {
+    "word": "Whimsical",
+    "part_of_speech": "adjective",
+    "definition": "playful, imaginative, and unpredictable",
+    "synonyms": [
+      "playful",
+      "fanciful",
+      "quirky"
+    ],
+    "antonyms": [
+      "serious",
+      "predictable"
+    ],
+    "sentence": "The artist’s whimsical designs made the classroom feel magical."
+  },
+  {
+    "word": "Abhorrent",
+    "part_of_speech": "adjective",
+    "definition": "extremely offensive or disgusting",
+    "synonyms": [
+      "repulsive",
+      "detestable",
+      "vile"
+    ],
+    "antonyms": [
+      "admirable",
+      "pleasant"
+    ],
+    "sentence": "They walked out because they found the comments completely abhorrent."
+  },
+  {
+    "word": "Convivial",
+    "part_of_speech": "adjective",
+    "definition": "friendly, lively, and enjoyable",
+    "synonyms": [
+      "cheerful",
+      "sociable",
+      "festive"
+    ],
+    "antonyms": [
+      "gloomy",
+      "dull"
+    ],
+    "sentence": "The reunion had a convivial vibe, with music, games, and laughter."
+  },
+  {
+    "word": "Prevalent",
+    "part_of_speech": "adjective",
+    "definition": "widespread or commonly occurring",
+    "synonyms": [
+      "common",
+      "widespread",
+      "rampant"
+    ],
+    "antonyms": [
+      "rare",
+      "uncommon"
+    ],
+    "sentence": "Social media is a prevalent source of news for many teens."
+  },
+  {
+    "word": "Paramount",
+    "part_of_speech": "adjective",
+    "definition": "more important than anything else",
+    "synonyms": [
+      "supreme",
+      "primary",
+      "essential"
+    ],
+    "antonyms": [
+      "minor",
+      "secondary"
+    ],
+    "sentence": "Student safety is paramount during any school event."
+  },
+  {
+    "word": "Inception",
+    "part_of_speech": "noun",
+    "definition": "the very beginning of something",
+    "synonyms": [
+      "start",
+      "origin",
+      "launch"
+    ],
+    "antonyms": [
+      "end",
+      "conclusion"
+    ],
+    "sentence": "She had been part of the club since its inception."
+  },
+  {
+    "word": "Intrinsic",
+    "part_of_speech": "adjective",
+    "definition": "belonging naturally to something; essential",
+    "synonyms": [
+      "inherent",
+      "innate",
+      "built-in"
+    ],
+    "antonyms": [
+      "extrinsic",
+      "external"
+    ],
+    "sentence": "The joy of helping others was intrinsic to his character."
+  },
+  {
+    "word": "Sentiment",
+    "part_of_speech": "noun",
+    "definition": "a feeling or emotion about something",
+    "synonyms": [
+      "feeling",
+      "emotion",
+      "opinion"
+    ],
+    "antonyms": [
+      "indifference",
+      "apathy"
+    ],
+    "sentence": "The general sentiment in the room was hopeful."
+  },
+  {
+    "word": "Conducive",
+    "part_of_speech": "adjective",
+    "definition": "making something more likely or possible",
+    "synonyms": [
+      "favorable",
+      "helpful",
+      "beneficial"
+    ],
+    "antonyms": [
+      "harmful",
+      "unfavorable"
+    ],
+    "sentence": "The quiet classroom was conducive to focused studying."
+  },
+  {
+    "word": "Garrulous",
+    "part_of_speech": "adjective",
+    "definition": "excessively talkative, especially about unimportant things",
+    "synonyms": [
+      "chatty",
+      "talkative",
+      "wordy"
+    ],
+    "antonyms": [
+      "quiet",
+      "reserved"
+    ],
+    "sentence": "The garrulous host kept the conversation going all night."
+  },
+  {
+    "word": "Fortitude",
+    "part_of_speech": "noun",
+    "definition": "courage in facing difficulty or pain",
+    "synonyms": [
+      "courage",
+      "resilience",
+      "bravery"
+    ],
+    "antonyms": [
+      "weakness",
+      "cowardice"
+    ],
+    "sentence": "Her fortitude during the crisis inspired everyone around her."
+  },
+  {
+    "word": "Delineate",
+    "part_of_speech": "verb",
+    "definition": "to describe or outline something clearly",
+    "synonyms": [
+      "describe",
+      "outline",
+      "detail"
+    ],
+    "antonyms": [
+      "confuse",
+      "obscure"
+    ],
+    "sentence": "The teacher asked them to delineate each step in their reasoning."
+  },
+  {
+    "word": "Consensus",
+    "part_of_speech": "noun",
+    "definition": "a general agreement among a group",
+    "synonyms": [
+      "agreement",
+      "unity",
+      "harmony"
+    ],
+    "antonyms": [
+      "disagreement",
+      "division"
+    ],
+    "sentence": "The group reached a consensus to move the event to Saturday."
+  },
+  {
+    "word": "Repudiate",
+    "part_of_speech": "verb",
+    "definition": "to refuse to accept or support something",
+    "synonyms": [
+      "reject",
+      "deny",
+      "disown"
+    ],
+    "antonyms": [
+      "accept",
+      "embrace"
+    ],
+    "sentence": "She quickly repudiated the rumor before it spread."
+  },
+  {
+    "word": "Truculent",
+    "part_of_speech": "adjective",
+    "definition": "eager to fight or argue; aggressively defiant",
+    "synonyms": [
+      "hostile",
+      "aggressive",
+      "combative"
+    ],
+    "antonyms": [
+      "gentle",
+      "cooperative"
+    ],
+    "sentence": "His truculent replies made the group chat tense."
+  },
+  {
+    "word": "Gallantry",
+    "part_of_speech": "noun",
+    "definition": "brave behavior or respectful attention toward others",
+    "synonyms": [
+      "bravery",
+      "chivalry",
+      "heroism"
+    ],
+    "antonyms": [
+      "cowardice",
+      "rudeness"
+    ],
+    "sentence": "His gallantry during the emergency did not go unnoticed."
+  },
+  {
+    "word": "Tenacious",
+    "part_of_speech": "adjective",
+    "definition": "very determined and not easily giving up",
+    "synonyms": [
+      "persistent",
+      "determined",
+      "stubborn"
+    ],
+    "antonyms": [
+      "weak",
+      "yielding"
+    ],
+    "sentence": "Her tenacious effort finally paid off with a scholarship."
+  },
+  {
+    "word": "Audacious",
+    "part_of_speech": "adjective",
+    "definition": "showing a willingness to take bold risks",
+    "synonyms": [
+      "bold",
+      "daring",
+      "fearless"
+    ],
+    "antonyms": [
+      "timid",
+      "cautious"
+    ],
+    "sentence": "Launching a business in high school was an audacious move."
+  },
+  {
+    "word": "Querulous",
+    "part_of_speech": "adjective",
+    "definition": "complaining in an annoying or whining way",
+    "synonyms": [
+      "whiny",
+      "petulant",
+      "grumbling"
+    ],
+    "antonyms": [
+      "content",
+      "cheerful"
+    ],
+    "sentence": "After a long day, he grew querulous about every little inconvenience."
+  },
+  {
+    "word": "Voracious",
+    "part_of_speech": "adjective",
+    "definition": "having an extremely eager appetite for something",
+    "synonyms": [
+      "eager",
+      "hungry",
+      "insatiable"
+    ],
+    "antonyms": [
+      "apathetic",
+      "satisfied"
+    ],
+    "sentence": "She became a voracious reader once she found books she loved."
+  },
+  {
+    "word": "Frivolous",
+    "part_of_speech": "adjective",
+    "definition": "not having any serious purpose or value",
+    "synonyms": [
+      "silly",
+      "trivial",
+      "playful"
+    ],
+    "antonyms": [
+      "serious",
+      "important"
+    ],
+    "sentence": "He tried to cut back on frivolous spending to save for college."
+  },
+  {
+    "word": "Ostracize",
+    "part_of_speech": "verb",
+    "definition": "to exclude someone from a group on purpose",
+    "synonyms": [
+      "exclude",
+      "shun",
+      "reject"
+    ],
+    "antonyms": [
+      "include",
+      "welcome"
+    ],
+    "sentence": "No one should be ostracized for being different."
+  },
+  {
+    "word": "Ascertain",
+    "part_of_speech": "verb",
+    "definition": "to find out or learn something for sure",
+    "synonyms": [
+      "determine",
+      "discover",
+      "verify"
+    ],
+    "antonyms": [
+      "guess",
+      "assume"
+    ],
+    "sentence": "The guidance counselor called to ascertain which college he chose."
+  },
+  {
+    "word": "Egregious",
+    "part_of_speech": "adjective",
+    "definition": "shockingly bad or noticeable in a negative way",
+    "synonyms": [
+      "outrageous",
+      "flagrant",
+      "terrible"
+    ],
+    "antonyms": [
+      "minor",
+      "slight"
+    ],
+    "sentence": "The referee’s egregious mistake changed the outcome of the game."
+  },
+  {
+    "word": "Facetious",
+    "part_of_speech": "adjective",
+    "definition": "treating serious issues with joking or inappropriate humor",
+    "synonyms": [
+      "playful",
+      "sarcastic",
+      "flippant"
+    ],
+    "antonyms": [
+      "serious",
+      "earnest"
+    ],
+    "sentence": "His facetious comment during the meeting did not land well."
+  },
+  {
+    "word": "Proponent",
+    "part_of_speech": "noun",
+    "definition": "a person who supports or argues for something",
+    "synonyms": [
+      "supporter",
+      "advocate",
+      "champion"
+    ],
+    "antonyms": [
+      "opponent",
+      "critic"
+    ],
+    "sentence": "She is a strong proponent of financial literacy for teens."
+  },
+  {
+    "word": "Microcosm",
+    "part_of_speech": "noun",
+    "definition": "a small version that represents a larger system",
+    "synonyms": [
+      "miniature world",
+      "sample",
+      "model"
+    ],
+    "antonyms": [
+      "macrocosm",
+      "universe"
+    ],
+    "sentence": "The classroom felt like a microcosm of the entire community."
+  },
+  {
+    "word": "Harbinger",
+    "part_of_speech": "noun",
+    "definition": "a sign that something is about to happen",
+    "synonyms": [
+      "sign",
+      "omen",
+      "forerunner"
+    ],
+    "antonyms": [
+      "result",
+      "outcome"
+    ],
+    "sentence": "The early cold snap felt like a harbinger of a harsh winter."
+  },
+  {
+    "word": "Deference",
+    "part_of_speech": "noun",
+    "definition": "polite respect shown to someone’s opinions or wishes",
+    "synonyms": [
+      "respect",
+      "regard",
+      "courtesy"
+    ],
+    "antonyms": [
+      "disrespect",
+      "defiance"
+    ],
+    "sentence": "In deference to his grandparents, he put his phone away at dinner."
+  },
+  {
+    "word": "Aesthetic",
+    "part_of_speech": "adjective",
+    "definition": "concerned with beauty or the appreciation of beauty",
+    "synonyms": [
+      "artistic",
+      "stylish",
+      "pleasing"
+    ],
+    "antonyms": [
+      "unattractive",
+      "tasteless"
+    ],
+    "sentence": "The new logo has a clean aesthetic that fits the brand perfectly."
+  },
+  {
+    "word": "Bombastic",
+    "part_of_speech": "adjective",
+    "definition": "using big or showy words with little real meaning",
+    "synonyms": [
+      "pompous",
+      "grandiose",
+      "inflated"
+    ],
+    "antonyms": [
+      "simple",
+      "understated"
+    ],
+    "sentence": "His bombastic speech sounded impressive but said very little."
+  },
+  {
+    "word": "Pragmatic",
+    "part_of_speech": "adjective",
+    "definition": "dealing with problems in a realistic and practical way",
+    "synonyms": [
+      "practical",
+      "realistic",
+      "sensible"
+    ],
+    "antonyms": [
+      "idealistic",
+      "impractical"
+    ],
+    "sentence": "Her pragmatic advice helped him make a solid plan."
+  },
+  {
+    "word": "Insinuate",
+    "part_of_speech": "verb",
+    "definition": "to suggest something in an indirect or subtle way",
+    "synonyms": [
+      "imply",
+      "hint",
+      "suggest"
+    ],
+    "antonyms": [
+      "declare",
+      "state"
+    ],
+    "sentence": "He tried to insinuate that the mistake was not his fault."
+  },
+  {
+    "word": "Predicate",
+    "part_of_speech": "verb",
+    "definition": "to base something on a particular idea or belief",
+    "synonyms": [
+      "base",
+      "found",
+      "establish"
+    ],
+    "antonyms": [
+      "separate",
+      "detach"
+    ],
+    "sentence": "The plan was predicated on students actually using the new app."
+  },
+  {
+    "word": "Embellish",
+    "part_of_speech": "verb",
+    "definition": "to decorate or add extra details, sometimes exaggerated ones",
+    "synonyms": [
+      "decorate",
+      "enhance",
+      "exaggerate"
+    ],
+    "antonyms": [
+      "simplify",
+      "strip"
+    ],
+    "sentence": "He liked to embellish his stories to make them more dramatic."
+  },
+  {
+    "word": "Subjugate",
+    "part_of_speech": "verb",
+    "definition": "to bring someone or something under control, often by force",
+    "synonyms": [
+      "dominate",
+      "conquer",
+      "control"
+    ],
+    "antonyms": [
+      "liberate",
+      "free"
+    ],
+    "sentence": "The story shows how one group tried to subjugate another."
+  },
+  {
+    "word": "Imperious",
+    "part_of_speech": "adjective",
+    "definition": "acting like a boss in a proud and commanding way",
+    "synonyms": [
+      "domineering",
+      "overbearing",
+      "authoritative"
+    ],
+    "antonyms": [
+      "humble",
+      "submissive"
+    ],
+    "sentence": "His imperious tone made it sound like a command, not a request."
+  },
+  {
+    "word": "Disparage",
+    "part_of_speech": "verb",
+    "definition": "to speak about someone or something in a disrespectful way",
+    "synonyms": [
+      "belittle",
+      "mock",
+      "dismiss"
+    ],
+    "antonyms": [
+      "praise",
+      "compliment"
+    ],
+    "sentence": "It is easy to disparage someone online when you never see them in person."
+  },
+  {
+    "word": "Implicate",
+    "part_of_speech": "verb",
+    "definition": "to show or suggest that someone is involved in something bad",
+    "synonyms": [
+      "involve",
+      "blame",
+      "entangle"
+    ],
+    "antonyms": [
+      "clear",
+      "exonerate"
+    ],
+    "sentence": "The messages seemed to implicate him in the cheating scandal."
+  },
+  {
+    "word": "Precedent",
+    "part_of_speech": "noun",
+    "definition": "an earlier event or decision used as a guide for future ones",
+    "synonyms": [
+      "example",
+      "model",
+      "standard"
+    ],
+    "antonyms": [
+      "departure",
+      "exception"
+    ],
+    "sentence": "The court’s ruling set a new precedent for similar cases."
+  },
+  {
+    "word": "Insatiable",
+    "part_of_speech": "adjective",
+    "definition": "impossible to satisfy",
+    "synonyms": [
+      "unquenchable",
+      "voracious",
+      "greedy"
+    ],
+    "antonyms": [
+      "satisfied",
+      "content"
+    ],
+    "sentence": "She had an insatiable curiosity about how things work."
+  },
+  {
+    "word": "Precarious",
+    "part_of_speech": "adjective",
+    "definition": "dangerously unstable or insecure",
+    "synonyms": [
+      "risky",
+      "uncertain",
+      "unstable"
+    ],
+    "antonyms": [
+      "secure",
+      "safe"
+    ],
+    "sentence": "Balancing so many responsibilities can feel precarious at times."
+  },
+  {
+    "word": "Prodigious",
+    "part_of_speech": "adjective",
+    "definition": "remarkably large or impressive",
+    "synonyms": [
+      "enormous",
+      "amazing",
+      "extraordinary"
+    ],
+    "antonyms": [
+      "ordinary",
+      "small"
+    ],
+    "sentence": "She showed prodigious talent as a writer from a young age."
+  },
+  {
+    "word": "Capricious",
+    "part_of_speech": "adjective",
+    "definition": "changing suddenly and unpredictably",
+    "synonyms": [
+      "unpredictable",
+      "fickle",
+      "erratic"
+    ],
+    "antonyms": [
+      "steady",
+      "consistent"
+    ],
+    "sentence": "Her capricious moods made it hard to know how she would react."
+  },
+  {
+    "word": "Impeccable",
+    "part_of_speech": "adjective",
+    "definition": "perfect and without any mistakes",
+    "synonyms": [
+      "flawless",
+      "perfect",
+      "faultless"
+    ],
+    "antonyms": [
+      "flawed",
+      "imperfect"
+    ],
+    "sentence": "Her essay was impeccable, with not a single typo."
+  },
+  {
+    "word": "Despondent",
+    "part_of_speech": "adjective",
+    "definition": "feeling extremely discouraged or hopeless",
+    "synonyms": [
+      "downcast",
+      "depressed",
+      "discouraged"
+    ],
+    "antonyms": [
+      "hopeful",
+      "optimistic"
+    ],
+    "sentence": "He felt despondent after not getting into his top choice school."
+  },
+  {
+    "word": "Tumultuous",
+    "part_of_speech": "adjective",
+    "definition": "loud, confused, and full of disorder",
+    "synonyms": [
+      "chaotic",
+      "stormy",
+      "noisy"
+    ],
+    "antonyms": [
+      "calm",
+      "peaceful"
+    ],
+    "sentence": "The crowd erupted in tumultuous applause after the final play."
+  },
+  {
+    "word": "Gregarious",
+    "part_of_speech": "adjective",
+    "definition": "enjoying the company of others; sociable",
+    "synonyms": [
+      "sociable",
+      "outgoing",
+      "friendly"
+    ],
+    "antonyms": [
+      "introverted",
+      "reserved"
+    ],
+    "sentence": "Her gregarious nature made her the center of every gathering."
+  },
+  {
+    "word": "Phlegmatic",
+    "part_of_speech": "adjective",
+    "definition": "calm and not easily excited or upset",
+    "synonyms": [
+      "calm",
+      "unemotional",
+      "stoic"
+    ],
+    "antonyms": [
+      "emotional",
+      "excitable"
+    ],
+    "sentence": "His phlegmatic reaction to the big news surprised everyone."
+  },
+  {
+    "word": "Obsequious",
+    "part_of_speech": "adjective",
+    "definition": "too eager to please or obey someone",
+    "synonyms": [
+      "submissive",
+      "fawning",
+      "overly attentive"
+    ],
+    "antonyms": [
+      "assertive",
+      "defiant"
+    ],
+    "sentence": "His obsequious behavior around the boss annoyed his coworkers."
+  },
+  {
+    "word": "Complacent",
+    "part_of_speech": "adjective",
+    "definition": "too satisfied and unconcerned about potential problems",
+    "synonyms": [
+      "self-satisfied",
+      "smug",
+      "unbothered"
+    ],
+    "antonyms": [
+      "motivated",
+      "concerned"
+    ],
+    "sentence": "After a few wins, the team grew complacent and stopped practicing as hard."
+  },
+  {
+    "word": "Fallacious",
+    "part_of_speech": "adjective",
+    "definition": "based on a mistaken belief or faulty reasoning",
+    "synonyms": [
+      "misleading",
+      "false",
+      "invalid"
+    ],
+    "antonyms": [
+      "sound",
+      "valid"
+    ],
+    "sentence": "The argument was fallacious because it relied on stereotypes."
+  },
+  {
+    "word": "Altruistic",
+    "part_of_speech": "adjective",
+    "definition": "showing selfless concern for the well-being of others",
+    "synonyms": [
+      "selfless",
+      "charitable",
+      "generous"
+    ],
+    "antonyms": [
+      "selfish",
+      "greedy"
+    ],
+    "sentence": "Her altruistic decision to donate her bonus surprised everyone at work."
+  },
+  {
+    "word": "Rhapsodize",
+    "part_of_speech": "verb",
+    "definition": "to speak or write with great enthusiasm about something",
+    "synonyms": [
+      "gush",
+      "enthuse",
+      "praise"
+    ],
+    "antonyms": [
+      "criticize",
+      "complain"
+    ],
+    "sentence": "She could rhapsodize about her favorite book for hours."
+  },
+  {
+    "word": "Scrupulous",
+    "part_of_speech": "adjective",
+    "definition": "very careful and honest about doing what is right",
+    "synonyms": [
+      "honest",
+      "careful",
+      "conscientious"
+    ],
+    "antonyms": [
+      "careless",
+      "dishonest"
+    ],
+    "sentence": "She was scrupulous about citing every source in her paper."
+  },
+  {
+    "word": "Stigmatize",
+    "part_of_speech": "verb",
+    "definition": "to label or treat someone as bad or disgraceful",
+    "synonyms": [
+      "shame",
+      "brand",
+      "label"
+    ],
+    "antonyms": [
+      "accept",
+      "embrace"
+    ],
+    "sentence": "We should never stigmatize people for asking for mental health support."
+  },
+  {
+    "word": "Circumvent",
+    "part_of_speech": "verb",
+    "definition": "to find a way around a rule or obstacle",
+    "synonyms": [
+      "avoid",
+      "bypass",
+      "evade"
+    ],
+    "antonyms": [
+      "face",
+      "confront"
+    ],
+    "sentence": "They tried to circumvent the long line by using a side entrance."
+  },
+  {
+    "word": "Jeopardize",
+    "part_of_speech": "verb",
+    "definition": "to put something at risk of being harmed or lost",
+    "synonyms": [
+      "endanger",
+      "risk",
+      "threaten"
+    ],
+    "antonyms": [
+      "protect",
+      "safeguard"
+    ],
+    "sentence": "Turning in work late could jeopardize her scholarship chances."
+  },
+  {
+    "word": "Formidable",
+    "part_of_speech": "adjective",
+    "definition": "inspiring fear or respect because of size, strength, or ability",
+    "synonyms": [
+      "intimidating",
+      "powerful",
+      "impressive"
+    ],
+    "antonyms": [
+      "weak",
+      "unimpressive"
+    ],
+    "sentence": "They faced a formidable opponent in the championship game."
+  },
+  {
+    "word": "Contentious",
+    "part_of_speech": "adjective",
+    "definition": "likely to cause arguments or disagreement",
+    "synonyms": [
+      "controversial",
+      "argumentative",
+      "disputed"
+    ],
+    "antonyms": [
+      "peaceful",
+      "uncontested"
+    ],
+    "sentence": "The new dress code became a contentious issue among the students."
+  },
+  {
+    "word": "Pretentious",
+    "part_of_speech": "adjective",
+    "definition": "trying to seem more important or impressive than you are",
+    "synonyms": [
+      "showy",
+      "snobbish",
+      "flashy"
+    ],
+    "antonyms": [
+      "modest",
+      "simple"
+    ],
+    "sentence": "The restaurant’s menu descriptions felt a bit pretentious."
+  },
+  {
+    "word": "Vainglorious",
+    "part_of_speech": "adjective",
+    "definition": "excessively proud of one’s achievements",
+    "synonyms": [
+      "boastful",
+      "arrogant",
+      "conceited"
+    ],
+    "antonyms": [
+      "modest",
+      "humble"
+    ],
+    "sentence": "His vainglorious posts made it seem like he never failed."
+  },
+  {
+    "word": "Elucidate",
+    "part_of_speech": "verb",
+    "definition": "to explain something clearly",
+    "synonyms": [
+      "clarify",
+      "explain",
+      "illuminate"
+    ],
+    "antonyms": [
+      "confuse",
+      "obscure"
+    ],
+    "sentence": "The tutor used real-life examples to elucidate the math concept."
+  },
+  {
+    "word": "Antipathy",
+    "part_of_speech": "noun",
+    "definition": "a strong feeling of dislike",
+    "synonyms": [
+      "hostility",
+      "aversion",
+      "hatred"
+    ],
+    "antonyms": [
+      "affection",
+      "liking"
+    ],
+    "sentence": "He had a deep antipathy toward lying in any form."
+  },
+  {
+    "word": "Eradicate",
+    "part_of_speech": "verb",
+    "definition": "to completely get rid of something",
+    "synonyms": [
+      "eliminate",
+      "wipe out",
+      "remove"
+    ],
+    "antonyms": [
+      "preserve",
+      "maintain"
+    ],
+    "sentence": "The organization works to eradicate hunger in their community."
+  },
+  {
+    "word": "Cacophony",
+    "part_of_speech": "noun",
+    "definition": "a harsh mixture of loud, unpleasant sounds",
+    "synonyms": [
+      "noise",
+      "racket",
+      "discord"
+    ],
+    "antonyms": [
+      "harmony",
+      "melody"
+    ],
+    "sentence": "The hallway was a cacophony of lockers slamming and students talking."
+  },
+  {
+    "word": "Itinerant",
+    "part_of_speech": "adjective",
+    "definition": "moving from place to place, often for work",
+    "synonyms": [
+      "wandering",
+      "traveling",
+      "roving"
+    ],
+    "antonyms": [
+      "settled",
+      "stationary"
+    ],
+    "sentence": "Her father’s itinerant job meant they moved every few years."
+  },
+  {
+    "word": "Dichotomy",
+    "part_of_speech": "noun",
+    "definition": "a clear division between two completely different things",
+    "synonyms": [
+      "contrast",
+      "split",
+      "division"
+    ],
+    "antonyms": [
+      "unity",
+      "similarity"
+    ],
+    "sentence": "The film explores the dichotomy between public image and private reality."
+  },
+  {
+    "word": "Omnipotent",
+    "part_of_speech": "adjective",
+    "definition": "having unlimited power or authority",
+    "synonyms": [
+      "all-powerful",
+      "supreme",
+      "almighty"
+    ],
+    "antonyms": [
+      "powerless",
+      "weak"
+    ],
+    "sentence": "As a child, he thought adults were almost omnipotent."
+  },
+  {
+    "word": "Meticulous",
+    "part_of_speech": "adjective",
+    "definition": "showing great attention to detail",
+    "synonyms": [
+      "careful",
+      "precise",
+      "thorough"
+    ],
+    "antonyms": [
+      "careless",
+      "sloppy"
+    ],
+    "sentence": "He was meticulous about checking every answer on the test."
+  },
+  {
+    "word": "Insinuated",
+    "part_of_speech": "verb",
+    "definition": "suggested something indirectly or subtly",
+    "synonyms": [
+      "implied",
+      "hinted",
+      "suggested"
+    ],
+    "antonyms": [
+      "stated",
+      "announced"
+    ],
+    "sentence": "She insinuated that the decision was unfair without saying it outright."
+  },
+  {
+    "word": "Felicitous",
+    "part_of_speech": "adjective",
+    "definition": "well-chosen or suited to the situation",
+    "synonyms": [
+      "appropriate",
+      "fitting",
+      "timely"
+    ],
+    "antonyms": [
+      "awkward",
+      "inappropriate"
+    ],
+    "sentence": "Her felicitous choice of words calmed the tense room."
+  },
+  {
+    "word": "Immaculate",
+    "part_of_speech": "adjective",
+    "definition": "perfectly clean or free from flaws",
+    "synonyms": [
+      "spotless",
+      "flawless",
+      "pure"
+    ],
+    "antonyms": [
+      "dirty",
+      "flawed"
+    ],
+    "sentence": "She kept her workspace immaculate, with everything in its place."
+  },
+  {
+    "word": "Ubiquitous",
+    "part_of_speech": "adjective",
+    "definition": "seeming to be everywhere at once",
+    "synonyms": [
+      "everywhere",
+      "widespread",
+      "common"
+    ],
+    "antonyms": [
+      "rare",
+      "scarce"
+    ],
+    "sentence": "Smartphones are so ubiquitous that it is hard to imagine life without them."
+  },
+  {
+    "word": "Complicity",
+    "part_of_speech": "noun",
+    "definition": "involvement in a wrongdoing or crime",
+    "synonyms": [
+      "collaboration",
+      "involvement",
+      "participation"
+    ],
+    "antonyms": [
+      "innocence",
+      "detachment"
+    ],
+    "sentence": "By staying silent, he risked being seen as in complicity with the cheating."
+  },
+  {
+    "word": "Benevolent",
+    "part_of_speech": "adjective",
+    "definition": "kind and generous, wanting to help others",
+    "synonyms": [
+      "kind",
+      "charitable",
+      "compassionate"
+    ],
+    "antonyms": [
+      "cruel",
+      "unkind"
+    ],
+    "sentence": "The benevolent donor chose to stay anonymous."
+  },
+  {
+    "word": "Capitulate",
+    "part_of_speech": "verb",
+    "definition": "to stop resisting and finally give in",
+    "synonyms": [
+      "surrender",
+      "yield",
+      "submit"
+    ],
+    "antonyms": [
+      "resist",
+      "fight"
+    ],
+    "sentence": "The team refused to capitulate, even when the score looked hopeless."
+  },
+  {
+    "word": "Evanescent",
+    "part_of_speech": "adjective",
+    "definition": "lasting for only a short time; quickly fading",
+    "synonyms": [
+      "fleeting",
+      "temporary",
+      "short-lived"
+    ],
+    "antonyms": [
+      "lasting",
+      "enduring"
+    ],
+    "sentence": "The sunset’s colors were beautiful but evanescent."
+  },
+  {
+    "word": "Malevolent",
+    "part_of_speech": "adjective",
+    "definition": "having or showing a desire to cause harm",
+    "synonyms": [
+      "evil",
+      "malicious",
+      "spiteful"
+    ],
+    "antonyms": [
+      "benevolent",
+      "kind"
+    ],
+    "sentence": "The rumor took on a malevolent twist as it spread."
+  },
+  {
+    "word": "Derivative",
+    "part_of_speech": "adjective",
+    "definition": "not original; copied or based on something else",
+    "synonyms": [
+      "unoriginal",
+      "imitative",
+      "borrowed"
+    ],
+    "antonyms": [
+      "innovative",
+      "original"
+    ],
+    "sentence": "The movie felt derivative, like a mash-up of better films."
+  },
+  {
+    "word": "Assimilate",
+    "part_of_speech": "verb",
+    "definition": "to fully absorb information or to blend into a group or culture",
+    "synonyms": [
+      "absorb",
+      "integrate",
+      "adapt"
+    ],
+    "antonyms": [
+      "reject",
+      "exclude"
+    ],
+    "sentence": "It took time for him to assimilate into the new school environment."
+  },
+  {
+    "word": "Indomitable",
+    "part_of_speech": "adjective",
+    "definition": "impossible to defeat or discourage",
+    "synonyms": [
+      "unyielding",
+      "unbreakable",
+      "resilient"
+    ],
+    "antonyms": [
+      "weak",
+      "defeated"
+    ],
+    "sentence": "Her indomitable spirit kept the team hopeful."
+  },
+  {
+    "word": "Melancholic",
+    "part_of_speech": "adjective",
+    "definition": "feeling or expressing deep sadness",
+    "synonyms": [
+      "sad",
+      "gloomy",
+      "sorrowful"
+    ],
+    "antonyms": [
+      "cheerful",
+      "joyful"
+    ],
+    "sentence": "The song had a melancholic tone that matched his mood."
+  },
+  {
+    "word": "Indifferent",
+    "part_of_speech": "adjective",
+    "definition": "having no strong interest or concern",
+    "synonyms": [
+      "uninterested",
+      "apathetic",
+      "neutral"
+    ],
+    "antonyms": [
+      "passionate",
+      "concerned"
+    ],
+    "sentence": "She acted indifferent, but the outcome really mattered to her."
+  },
+  {
+    "word": "Incredulous",
+    "part_of_speech": "adjective",
+    "definition": "unwilling or unable to believe something",
+    "synonyms": [
+      "skeptical",
+      "doubtful",
+      "shocked"
+    ],
+    "antonyms": [
+      "convinced",
+      "trusting"
+    ],
+    "sentence": "He gave her an incredulous look when she told the story."
+  },
+  {
+    "word": "Unobtrusive",
+    "part_of_speech": "adjective",
+    "definition": "not attracting a lot of attention; low-key",
+    "synonyms": [
+      "low-key",
+      "subtle",
+      "inconspicuous"
+    ],
+    "antonyms": [
+      "noticeable",
+      "obvious"
+    ],
+    "sentence": "The security cameras were small and unobtrusive."
+  },
+  {
+    "word": "Belligerent",
+    "part_of_speech": "adjective",
+    "definition": "hostile and ready to start a fight",
+    "synonyms": [
+      "aggressive",
+      "combative",
+      "hostile"
+    ],
+    "antonyms": [
+      "peaceful",
+      "calm"
+    ],
+    "sentence": "His belligerent tone made the argument escalate quickly."
+  },
+  {
+    "word": "Reciprocate",
+    "part_of_speech": "verb",
+    "definition": "to give or feel something in return",
+    "synonyms": [
+      "return",
+      "repay",
+      "respond"
+    ],
+    "antonyms": [
+      "ignore",
+      "withhold"
+    ],
+    "sentence": "She tried to reciprocate his kindness whenever she could."
+  },
+  {
+    "word": "Wherewithal",
+    "part_of_speech": "noun",
+    "definition": "the money or resources needed to do something",
+    "synonyms": [
+      "means",
+      "resources",
+      "ability"
+    ],
+    "antonyms": [
+      "lack",
+      "shortage"
+    ],
+    "sentence": "She finally had the wherewithal to pay for her certification course."
+  },
+  {
+    "word": "Machination",
+    "part_of_speech": "noun",
+    "definition": "a secret or complicated plan, usually for something bad",
+    "synonyms": [
+      "scheme",
+      "plot",
+      "conspiracy"
+    ],
+    "antonyms": [
+      "honesty",
+      "openness"
+    ],
+    "sentence": "The villain’s machination was revealed at the end of the story."
+  },
+  {
+    "word": "Trepidation",
+    "part_of_speech": "noun",
+    "definition": "a feeling of fear or nervousness about something that may happen",
+    "synonyms": [
+      "anxiety",
+      "fear",
+      "unease"
+    ],
+    "antonyms": [
+      "confidence",
+      "calm"
+    ],
+    "sentence": "He opened the test results email with trepidation."
+  },
+  {
+    "word": "Predilection",
+    "part_of_speech": "noun",
+    "definition": "a natural liking for something",
+    "synonyms": [
+      "preference",
+      "fondness",
+      "bias"
+    ],
+    "antonyms": [
+      "dislike",
+      "aversion"
+    ],
+    "sentence": "He has a predilection for late-night study sessions."
+  },
+  {
+    "word": "Disconcerted",
+    "part_of_speech": "adjective",
+    "definition": "feeling unsettled, worried, or confused",
+    "synonyms": [
+      "unsettled",
+      "rattled",
+      "disturbed"
+    ],
+    "antonyms": [
+      "calm",
+      "composed"
+    ],
+    "sentence": "She looked disconcerted when the interviewer changed topics abruptly."
+  },
+  {
+    "word": "Effervescent",
+    "part_of_speech": "adjective",
+    "definition": "full of energy, enthusiasm, or bubbly personality",
+    "synonyms": [
+      "lively",
+      "bubbly",
+      "sparkling"
+    ],
+    "antonyms": [
+      "dull",
+      "flat"
+    ],
+    "sentence": "Her effervescent personality lit up every room she entered."
+  },
+  {
+    "word": "Cantankerous",
+    "part_of_speech": "adjective",
+    "definition": "bad-tempered and hard to get along with",
+    "synonyms": [
+      "irritable",
+      "grumpy",
+      "cranky"
+    ],
+    "antonyms": [
+      "pleasant",
+      "agreeable"
+    ],
+    "sentence": "The usually cantankerous neighbor surprised everyone by helping with the yard."
+  },
+  {
+    "word": "Supercilious",
+    "part_of_speech": "adjective",
+    "definition": "behaving as if you are better than others",
+    "synonyms": [
+      "arrogant",
+      "snobbish",
+      "condescending"
+    ],
+    "antonyms": [
+      "humble",
+      "respectful"
+    ],
+    "sentence": "His supercilious attitude turned off potential teammates."
+  },
+  {
+    "word": "Doppelganger",
+    "part_of_speech": "noun",
+    "definition": "a person who looks very similar to another person",
+    "synonyms": [
+      "double",
+      "twin",
+      "look-alike"
+    ],
+    "antonyms": [
+      "original",
+      "self"
+    ],
+    "sentence": "He joked that the actor on TV was his doppelganger."
+  },
+  {
+    "word": "Disingenuous",
+    "part_of_speech": "adjective",
+    "definition": "not sincere; pretending to know less or feel differently",
+    "synonyms": [
+      "insincere",
+      "deceitful",
+      "fake"
+    ],
+    "antonyms": [
+      "honest",
+      "genuine"
+    ],
+    "sentence": "His apology sounded disingenuous, like he just wanted to move on."
+  },
+  {
+    "word": "Surreptitious",
+    "part_of_speech": "adjective",
+    "definition": "kept secret because it would not be approved of",
+    "synonyms": [
+      "secret",
+      "stealthy",
+      "sneaky"
+    ],
+    "antonyms": [
+      "open",
+      "obvious"
+    ],
+    "sentence": "They exchanged surreptitious glances during the exam."
+  },
+  {
+    "word": "Quintessential",
+    "part_of_speech": "adjective",
+    "definition": "representing the most perfect example of something",
+    "synonyms": [
+      "classic",
+      "ideal",
+      "perfect"
+    ],
+    "antonyms": [
+      "atypical",
+      "uncharacteristic"
+    ],
+    "sentence": "She is the quintessential student leader: focused, kind, and dependable."
+  },
+  {
+    "word": "Grandiloquence",
+    "part_of_speech": "noun",
+    "definition": "a style of speaking that is overly fancy and showy",
+    "synonyms": [
+      "pomposity",
+      "pretentiousness",
+      "bombast"
+    ],
+    "antonyms": [
+      "simplicity",
+      "plainness"
+    ],
+    "sentence": "His grandiloquence during the presentation distracted from the main point."
+  },
+  {
+    "word": "Solidarity",
+    "part_of_speech": "noun",
+    "definition": "unity and mutual support within a group",
+    "synonyms": [
+      "unity",
+      "support",
+      "togetherness"
+    ],
+    "antonyms": [
+      "division",
+      "isolation"
+    ],
+    "sentence": "Students showed solidarity by wearing the same color to the rally."
+  },
+  {
+    "word": "Unilateral",
+    "part_of_speech": "adjective",
+    "definition": "done by one person or group without agreement from others",
+    "synonyms": [
+      "one-sided",
+      "independent",
+      "solo"
+    ],
+    "antonyms": [
+      "joint",
+      "mutual"
+    ],
+    "sentence": "The principal made a unilateral decision to change the schedule."
+  },
+  {
+    "word": "Dilapidated",
+    "part_of_speech": "adjective",
+    "definition": "run-down and in very bad condition",
+    "synonyms": [
+      "run-down",
+      "decrepit",
+      "shabby"
+    ],
+    "antonyms": [
+      "well-kept",
+      "renovated"
+    ],
+    "sentence": "They turned a dilapidated house into a cozy, modern home."
+  },
+  {
+    "word": "Feasibility",
+    "part_of_speech": "noun",
+    "definition": "the state of being possible or practical",
+    "synonyms": [
+      "possibility",
+      "workability",
+      "viability"
+    ],
+    "antonyms": [
+      "impossibility",
+      "implausibility"
+    ],
+    "sentence": "They met to discuss the feasibility of launching a new program."
+  },
+  {
+    "word": "Serendipity",
+    "part_of_speech": "noun",
+    "definition": "the lucky finding of something good without looking for it",
+    "synonyms": [
+      "good luck",
+      "chance",
+      "fluke"
+    ],
+    "antonyms": [
+      "misfortune",
+      "bad luck"
+    ],
+    "sentence": "Running into her future mentor at the airport felt like pure serendipity."
+  },
+  {
+    "word": "Vicissitudes",
+    "part_of_speech": "noun",
+    "definition": "unexpected changes or difficulties in life",
+    "synonyms": [
+      "ups and downs",
+      "changes",
+      "fluctuations"
+    ],
+    "antonyms": [
+      "stability",
+      "constancy"
+    ],
+    "sentence": "Despite life’s vicissitudes, she stayed focused on her goals."
+  },
+  {
+    "word": "Lackadaisical",
+    "part_of_speech": "adjective",
+    "definition": "showing little effort, interest, or energy",
+    "synonyms": [
+      "lazy",
+      "careless",
+      "unmotivated"
+    ],
+    "antonyms": [
+      "energetic",
+      "motivated"
+    ],
+    "sentence": "His lackadaisical approach to homework hurt his grades."
+  },
+  {
+    "word": "Metamorphosis",
+    "part_of_speech": "noun",
+    "definition": "a complete change in form, appearance, or character",
+    "synonyms": [
+      "transformation",
+      "change",
+      "shift"
+    ],
+    "antonyms": [
+      "stagnation",
+      "sameness"
+    ],
+    "sentence": "Her confidence went through a major metamorphosis in college."
+  },
+  {
+    "word": "Kaleidoscopic",
+    "part_of_speech": "adjective",
+    "definition": "constantly changing and full of colors or patterns",
+    "synonyms": [
+      "colorful",
+      "shifting",
+      "varied"
+    ],
+    "antonyms": [
+      "monotonous",
+      "unchanging"
+    ],
+    "sentence": "The city lights created a kaleidoscopic view from the rooftop."
+  },
+  {
+    "word": "Juxtaposition",
+    "part_of_speech": "noun",
+    "definition": "placing two things side by side to highlight their contrast",
+    "synonyms": [
+      "contrast",
+      "side-by-side placement",
+      "comparison"
+    ],
+    "antonyms": [
+      "separation",
+      "isolation"
+    ],
+    "sentence": "The artist used the juxtaposition of bright and dark colors to create tension."
+  },
+  {
+    "word": "Discombobulate",
+    "part_of_speech": "verb",
+    "definition": "to confuse or unsettle someone",
+    "synonyms": [
+      "confuse",
+      "baffle",
+      "upset"
+    ],
+    "antonyms": [
+      "clarify",
+      "reassure"
+    ],
+    "sentence": "The sudden change in schedule seemed to discombobulate everyone."
+  }
+]
